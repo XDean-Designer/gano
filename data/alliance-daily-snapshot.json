@@ -1,9 +1,9 @@
 {
   "ver": 9,
   "kind": "live-snapshot",
-  "capturedAt": "2026-12-01 13:37:49",
-  "source": "后台已核对快照 · 生产只读库实时 · 2026-12-01 13:37:49",
-  "note": "含作废券入库（有效 316 / 作废 0 / 合计 316）；亮码/扫码自 2026-11-11 取自 tb_alliance_click_stat；看板默认不含作废",
+  "capturedAt": "2026-12-01 14:42:49",
+  "source": "后台已核对快照 · 生产只读库实时 · 2026-12-01 14:42:49",
+  "note": "含作废券入库（有效 317 / 作废 0 / 合计 317）；亮码/扫码自 2026-11-11 取自 tb_alliance_click_stat；看板默认不含作废",
   "reportStart": "2026-11-11",
   "voidedCount": 0,
   "staff": [
@@ -905,6 +905,37 @@
     }
   ],
   "coupons": [
+    {
+      "claimTime": "2026-12-01 14:02:18",
+      "couponId": "1325141924189413400",
+      "couponName": "购卡满 5000",
+      "couponNo": "J2644A4GV7S8",
+      "couponPrice": "980",
+      "couponStatus": "2",
+      "couponType": "3",
+      "customerMobile": "18064191342",
+      "customerNickname": "",
+      "issueBrandType": "2",
+      "issueShopName": "GANO HAIR·北外滩来福士店",
+      "issueTime": "2026-12-01 14:02:18",
+      "issuerMobile": "15121161412",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "紫镜嘭弾护理一次",
+      "redeemBrandType": "",
+      "redeemMobile": "",
+      "redeemNickname": "",
+      "redeemShopName": "",
+      "redeemStaffName": "",
+      "redeemTime": "",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "15121161412",
+      "storeName": "GANO HAIR·北外滩来福士店",
+      "price": "980",
+      "status": "2"
+    },
     {
       "claimTime": "2026-12-01 13:26:22",
       "couponId": "1325132881890746400",
@@ -10724,13 +10755,13 @@
       "totalLimit": "1000"
     },
     {
-      "claimedCount": "103",
+      "claimedCount": "104",
       "couponName": "购卡满 5000",
       "couponType": "3",
       "issueBrandName": "GANO",
       "projectName": "紫镜嘭弾护理一次",
       "redeemBrandName": "丽妍雅集",
-      "remain": "897",
+      "remain": "896",
       "totalLimit": "1000"
     },
     {
@@ -10756,9 +10787,9 @@
     {
       "brandName": "GANO HAIR",
       "brandType": "2",
-      "issueCount": "219",
-      "scanCount": "156",
-      "claimCount": "139",
+      "issueCount": "220",
+      "scanCount": "157",
+      "claimCount": "140",
       "redeemCount": "9"
     }
   ],
@@ -10912,8 +10943,8 @@
       "brandName": "GANO HAIR",
       "shopId": "860000000000000100",
       "shopName": "GANO HAIR·北外滩来福士店",
-      "lightCount": 72,
-      "scanCount": 55
+      "lightCount": 73,
+      "scanCount": 56
     },
     {
       "brandType": "2",
@@ -12241,6 +12272,12 @@
         "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
         "date": "2026-12-01",
         "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
+        "date": "2026-12-01",
+        "lightCount": 1
       }
     ],
     "scan": [
@@ -13243,6 +13280,12 @@
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
+        "date": "2026-12-01",
+        "scanCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-12-01",
         "scanCount": 1
       }
@@ -14509,6 +14552,12 @@
         "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
         "date": "2026-12-01",
         "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
+        "date": "2026-12-01",
+        "lightCount": 1
       }
     ],
     "scan": [
@@ -15511,6 +15560,12 @@
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
+        "date": "2026-12-01",
+        "scanCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-12-01",
         "scanCount": 1
       }
