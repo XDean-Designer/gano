@@ -1,9 +1,9 @@
 {
   "ver": 9,
   "kind": "live-snapshot",
-  "capturedAt": "2026-12-01 14:42:49",
-  "source": "后台已核对快照 · 生产只读库实时 · 2026-12-01 14:42:49",
-  "note": "含作废券入库（有效 317 / 作废 0 / 合计 317）；亮码/扫码自 2026-11-11 取自 tb_alliance_click_stat；看板默认不含作废",
+  "capturedAt": "2026-12-02 14:57:18",
+  "source": "后台已核对快照 · 生产只读库实时 · 2026-12-02 14:57:18",
+  "note": "含作废券入库（有效 326 / 作废 0 / 合计 326）；亮码/扫码自 2026-11-11 取自 tb_alliance_click_stat；看板默认不含作废",
   "reportStart": "2026-11-11",
   "voidedCount": 0,
   "staff": [
@@ -905,6 +905,285 @@
     }
   ],
   "coupons": [
+    {
+      "claimTime": "2026-12-02 13:04:53",
+      "couponId": "1325489904398475300",
+      "couponName": "购卡满 5000",
+      "couponNo": "ZSPNNPVDC4UX",
+      "couponPrice": "980",
+      "couponStatus": "3",
+      "couponType": "3",
+      "customerMobile": "15902153451",
+      "customerNickname": "",
+      "issueBrandType": "2",
+      "issueShopName": "GANO HAIR·北外滩来福士店",
+      "issueTime": "2026-12-02 13:04:53",
+      "issuerMobile": "15121161412",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "紫镜嘭弾护理一次",
+      "redeemBrandType": "1",
+      "redeemMobile": "13661420957",
+      "redeemNickname": "",
+      "redeemShopName": "丽妍雅集Rubis SPA·北外滩来福士店",
+      "redeemStaffName": "",
+      "redeemTime": "2026-12-02 13:09:38",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "15121161412",
+      "storeName": "GANO HAIR·北外滩来福士店",
+      "price": "980",
+      "status": "3"
+    },
+    {
+      "claimTime": "2026-12-02 12:30:23",
+      "couponId": "1325481145253077000",
+      "couponName": "购卡满 5000",
+      "couponNo": "ZXPBBTEXPGFE",
+      "couponPrice": "980",
+      "couponStatus": "2",
+      "couponType": "3",
+      "customerMobile": "15962292203",
+      "customerNickname": "",
+      "issueBrandType": "2",
+      "issueShopName": "GANO hair 造型·苏州中心店",
+      "issueTime": "2026-12-02 12:30:23",
+      "issuerMobile": "17701566517",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "紫镜嘭弾护理一次",
+      "redeemBrandType": "",
+      "redeemMobile": "",
+      "redeemNickname": "",
+      "redeemShopName": "",
+      "redeemStaffName": "",
+      "redeemTime": "",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "17701566517",
+      "storeName": "GANO hair 造型·苏州中心店",
+      "price": "980",
+      "status": "2"
+    },
+    {
+      "claimTime": "2026-12-02 11:24:28",
+      "couponId": "1325464613127037000",
+      "couponName": "丽妍雅集 V3–V5",
+      "couponNo": "XU3M52W7J98X",
+      "couponPrice": "218",
+      "couponStatus": "3",
+      "couponType": "1",
+      "customerMobile": "13482722630",
+      "customerNickname": "",
+      "issueBrandType": "1",
+      "issueShopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
+      "issueTime": "2026-12-02 11:24:28",
+      "issuerMobile": "13816737102",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "首席设计师洗剪吹或法式头皮减压",
+      "redeemBrandType": "2",
+      "redeemMobile": "15121161412",
+      "redeemNickname": "",
+      "redeemShopName": "GANO HAIR·北外滩来福士店",
+      "redeemStaffName": "",
+      "redeemTime": "2026-12-02 13:22:58",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "13816737102",
+      "storeName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
+      "price": "218",
+      "status": "3"
+    },
+    {
+      "claimTime": "2026-12-01 20:07:52",
+      "couponId": "1325233942676742100",
+      "couponName": "购卡满 5000",
+      "couponNo": "6ZP6JFN9CGKD",
+      "couponPrice": "980",
+      "couponStatus": "2",
+      "couponType": "3",
+      "customerMobile": "18616170225",
+      "customerNickname": "",
+      "issueBrandType": "2",
+      "issueShopName": "GANO HAIR·北外滩来福士店",
+      "issueTime": "2026-12-01 20:07:52",
+      "issuerMobile": "15121161412",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "紫镜嘭弾护理一次",
+      "redeemBrandType": "",
+      "redeemMobile": "",
+      "redeemNickname": "",
+      "redeemShopName": "",
+      "redeemStaffName": "",
+      "redeemTime": "",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "15121161412",
+      "storeName": "GANO HAIR·北外滩来福士店",
+      "price": "980",
+      "status": "2"
+    },
+    {
+      "claimTime": "2026-12-01 18:52:09",
+      "couponId": "1325214852696350700",
+      "couponName": "购卡满 5000",
+      "couponNo": "4Y2XWMQAPAHW",
+      "couponPrice": "980",
+      "couponStatus": "2",
+      "couponType": "3",
+      "customerMobile": "15317222962",
+      "customerNickname": "",
+      "issueBrandType": "2",
+      "issueShopName": "GANO HAIR·北外滩来福士店",
+      "issueTime": "2026-12-01 18:52:09",
+      "issuerMobile": "15121161412",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "紫镜嘭弾护理一次",
+      "redeemBrandType": "",
+      "redeemMobile": "",
+      "redeemNickname": "",
+      "redeemShopName": "",
+      "redeemStaffName": "",
+      "redeemTime": "",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "15121161412",
+      "storeName": "GANO HAIR·北外滩来福士店",
+      "price": "980",
+      "status": "2"
+    },
+    {
+      "claimTime": "2026-12-01 18:33:52",
+      "couponId": "1325210270721220600",
+      "couponName": "丽妍雅集 V3–V5",
+      "couponNo": "9NKDTZUVCQ4A",
+      "couponPrice": "218",
+      "couponStatus": "2",
+      "couponType": "1",
+      "customerMobile": "18502124552",
+      "customerNickname": "",
+      "issueBrandType": "1",
+      "issueShopName": "丽妍雅集Rubis SPA·仲盛世界商城店",
+      "issueTime": "2026-12-01 18:33:52",
+      "issuerMobile": "13122698939",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "首席设计师洗剪吹或法式头皮减压",
+      "redeemBrandType": "",
+      "redeemMobile": "",
+      "redeemNickname": "",
+      "redeemShopName": "",
+      "redeemStaffName": "",
+      "redeemTime": "",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "13122698939",
+      "storeName": "丽妍雅集Rubis SPA·仲盛世界商城店",
+      "price": "218",
+      "status": "2"
+    },
+    {
+      "claimTime": "2026-12-01 17:04:32",
+      "couponId": "1325187730065956900",
+      "couponName": "购卡满 5000",
+      "couponNo": "TQMMQZP6HC2T",
+      "couponPrice": "980",
+      "couponStatus": "2",
+      "couponType": "3",
+      "customerMobile": "15849332225",
+      "customerNickname": "",
+      "issueBrandType": "2",
+      "issueShopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+      "issueTime": "2026-12-01 17:04:32",
+      "issuerMobile": "18913069517",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "紫镜嘭弾护理一次",
+      "redeemBrandType": "",
+      "redeemMobile": "",
+      "redeemNickname": "",
+      "redeemShopName": "",
+      "redeemStaffName": "",
+      "redeemTime": "",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "18913069517",
+      "storeName": "GANO HAIR+奈造型设计·仁恒仓街店",
+      "price": "980",
+      "status": "2"
+    },
+    {
+      "claimTime": "2026-12-01 15:02:50",
+      "couponId": "1325156997989507000",
+      "couponName": "购卡满 5000",
+      "couponNo": "GE49Y9BMNCSC",
+      "couponPrice": "980",
+      "couponStatus": "2",
+      "couponType": "3",
+      "customerMobile": "13503768573",
+      "customerNickname": "",
+      "issueBrandType": "2",
+      "issueShopName": "GANO HAIR·北外滩来福士店",
+      "issueTime": "2026-12-01 15:02:50",
+      "issuerMobile": "15121161412",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "紫镜嘭弾护理一次",
+      "redeemBrandType": "",
+      "redeemMobile": "",
+      "redeemNickname": "",
+      "redeemShopName": "",
+      "redeemStaffName": "",
+      "redeemTime": "",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "15121161412",
+      "storeName": "GANO HAIR·北外滩来福士店",
+      "price": "980",
+      "status": "2"
+    },
+    {
+      "claimTime": "2026-12-01 14:53:14",
+      "couponId": "1325154711192051700",
+      "couponName": "丽妍雅集 V3–V5",
+      "couponNo": "SEK3Y8R6QG3S",
+      "couponPrice": "218",
+      "couponStatus": "2",
+      "couponType": "1",
+      "customerMobile": "15950078078",
+      "customerNickname": "",
+      "issueBrandType": "1",
+      "issueShopName": "丽妍雅集Rubis SPA·久光百货店",
+      "issueTime": "2026-12-01 14:53:14",
+      "issuerMobile": "13812670134",
+      "issuerNickname": "",
+      "issuerStaffName": "",
+      "projectName": "首席设计师洗剪吹或法式头皮减压",
+      "redeemBrandType": "",
+      "redeemMobile": "",
+      "redeemNickname": "",
+      "redeemShopName": "",
+      "redeemStaffName": "",
+      "redeemTime": "",
+      "voidOperatorName": "",
+      "voidReason": "",
+      "voidTime": "",
+      "issuerPhone": "13812670134",
+      "storeName": "丽妍雅集Rubis SPA·久光百货店",
+      "price": "218",
+      "status": "2"
+    },
     {
       "claimTime": "2026-12-01 14:02:18",
       "couponId": "1325141924189413400",
@@ -10735,13 +11014,13 @@
   ],
   "quotas": [
     {
-      "claimedCount": "165",
+      "claimedCount": "168",
       "couponName": "丽妍雅集 V3–V5",
       "couponType": "1",
       "issueBrandName": "丽妍雅集",
       "projectName": "首席设计师洗剪吹或法式头皮减压",
       "redeemBrandName": "GANO",
-      "remain": "835",
+      "remain": "832",
       "totalLimit": "1000"
     },
     {
@@ -10755,13 +11034,13 @@
       "totalLimit": "1000"
     },
     {
-      "claimedCount": "104",
+      "claimedCount": "110",
       "couponName": "购卡满 5000",
       "couponType": "3",
       "issueBrandName": "GANO",
       "projectName": "紫镜嘭弾护理一次",
       "redeemBrandName": "丽妍雅集",
-      "remain": "896",
+      "remain": "890",
       "totalLimit": "1000"
     },
     {
@@ -10779,18 +11058,18 @@
     {
       "brandName": "丽妍雅集",
       "brandType": "1",
-      "issueCount": "428",
-      "scanCount": "228",
-      "claimCount": "177",
-      "redeemCount": "14"
+      "issueCount": "431",
+      "scanCount": "231",
+      "claimCount": "180",
+      "redeemCount": "15"
     },
     {
       "brandName": "GANO HAIR",
       "brandType": "2",
-      "issueCount": "220",
-      "scanCount": "157",
-      "claimCount": "140",
-      "redeemCount": "9"
+      "issueCount": "228",
+      "scanCount": "173",
+      "claimCount": "146",
+      "redeemCount": "10"
     }
   ],
   "storeClicks": [
@@ -10807,8 +11086,8 @@
       "brandName": "丽妍雅集",
       "shopId": "860000000000000300",
       "shopName": "丽妍雅集Rubis SPA·久光百货店",
-      "lightCount": 47,
-      "scanCount": 23
+      "lightCount": 48,
+      "scanCount": 24
     },
     {
       "brandType": "1",
@@ -10823,8 +11102,8 @@
       "brandName": "丽妍雅集",
       "shopId": "860000000000000300",
       "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
-      "lightCount": 33,
-      "scanCount": 19
+      "lightCount": 34,
+      "scanCount": 20
     },
     {
       "brandType": "1",
@@ -10871,8 +11150,8 @@
       "brandName": "丽妍雅集",
       "shopId": "860000000000000300",
       "shopName": "丽妍雅集Rubis SPA·仲盛世界商城店",
-      "lightCount": 18,
-      "scanCount": 9
+      "lightCount": 19,
+      "scanCount": 10
     },
     {
       "brandType": "1",
@@ -10943,8 +11222,8 @@
       "brandName": "GANO HAIR",
       "shopId": "860000000000000100",
       "shopName": "GANO HAIR·北外滩来福士店",
-      "lightCount": 73,
-      "scanCount": 56
+      "lightCount": 78,
+      "scanCount": 60
     },
     {
       "brandType": "2",
@@ -10991,8 +11270,16 @@
       "brandName": "GANO HAIR",
       "shopId": "860000000000000100",
       "shopName": "GANO hair 造型·苏州中心店",
-      "lightCount": 12,
-      "scanCount": 9
+      "lightCount": 13,
+      "scanCount": 10
+    },
+    {
+      "brandType": "2",
+      "brandName": "GANO HAIR",
+      "shopId": "860000000000000100",
+      "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+      "lightCount": 8,
+      "scanCount": 14
     },
     {
       "brandType": "2",
@@ -11001,14 +11288,6 @@
       "shopName": "GANO HAIR·荟聚店",
       "lightCount": 8,
       "scanCount": 4
-    },
-    {
-      "brandType": "2",
-      "brandName": "GANO HAIR",
-      "shopId": "860000000000000100",
-      "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
-      "lightCount": 6,
-      "scanCount": 3
     }
   ],
   "clicksByDay": {
@@ -11021,13 +11300,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
+        "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
         "date": "2026-11-11",
         "lightCount": 4
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
+        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
         "date": "2026-11-11",
         "lightCount": 4
       },
@@ -11117,13 +11396,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
+        "shopName": "丽妍雅集Rubis SPA·蟠龙新天地店",
         "date": "2026-11-12",
         "lightCount": 5
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·蟠龙新天地店",
+        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
         "date": "2026-11-12",
         "lightCount": 5
       },
@@ -11315,13 +11594,13 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR+奈造型设计·虹桥天地店",
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-14",
         "lightCount": 3
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
+        "shopName": "GANO HAIR+奈造型设计·虹桥天地店",
         "date": "2026-11-14",
         "lightCount": 3
       },
@@ -11387,6 +11666,12 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "date": "2026-11-16",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·苏州中心广场店",
         "date": "2026-11-16",
         "lightCount": 1
@@ -11394,12 +11679,6 @@
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
-        "date": "2026-11-16",
-        "lightCount": 1
-      },
-      {
-        "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-16",
         "lightCount": 1
       },
@@ -11417,13 +11696,13 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·长宁来福士店",
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-16",
         "lightCount": 1
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
+        "shopName": "GANO HAIR·长宁来福士店",
         "date": "2026-11-16",
         "lightCount": 1
       },
@@ -11531,6 +11810,12 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
+        "date": "2026-11-19",
+        "lightCount": 2
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·芮欧百货店",
         "date": "2026-11-19",
         "lightCount": 2
@@ -11549,25 +11834,19 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
-        "date": "2026-11-19",
-        "lightCount": 2
-      },
-      {
-        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·凯德LuOne店",
         "date": "2026-11-19",
         "lightCount": 1
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·西岸中环店",
+        "shopName": "丽妍雅集Rubis SPA·LU1885陆里店",
         "date": "2026-11-19",
         "lightCount": 1
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·LU1885陆里店",
+        "shopName": "丽妍雅集Rubis SPA·西岸中环店",
         "date": "2026-11-19",
         "lightCount": 1
       },
@@ -11633,13 +11912,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·美罗百货店",
+        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
         "date": "2026-11-20",
         "lightCount": 4
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
+        "shopName": "丽妍雅集Rubis SPA·美罗百货店",
         "date": "2026-11-20",
         "lightCount": 4
       },
@@ -11675,25 +11954,25 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·宝杨宝龙广场店",
-        "date": "2026-11-20",
-        "lightCount": 2
-      },
-      {
-        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·仲盛世界商城店",
         "date": "2026-11-20",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·凯德LuOne店",
+        "shopName": "丽妍雅集Rubis SPA·宝杨宝龙广场店",
+        "date": "2026-11-20",
+        "lightCount": 2
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
         "date": "2026-11-20",
         "lightCount": 1
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
+        "shopName": "丽妍雅集Rubis SPA·凯德LuOne店",
         "date": "2026-11-20",
         "lightCount": 1
       },
@@ -11723,6 +12002,12 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "date": "2026-11-21",
+        "lightCount": 7
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
         "date": "2026-11-21",
         "lightCount": 7
@@ -11730,12 +12015,6 @@
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·凯德LuOne店",
-        "date": "2026-11-21",
-        "lightCount": 7
-      },
-      {
-        "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-21",
         "lightCount": 7
       },
@@ -11801,21 +12080,15 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·苏州中心广场店",
-        "date": "2026-11-22",
-        "lightCount": 2
-      },
-      {
-        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
         "date": "2026-11-22",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "shopName": "丽妍雅集Rubis SPA·苏州中心广场店",
         "date": "2026-11-22",
-        "lightCount": 1
+        "lightCount": 2
       },
       {
         "brandType": 1,
@@ -11824,16 +12097,10 @@
         "lightCount": 1
       },
       {
-        "brandType": 2,
-        "shopName": "GANO HAIR·上海来福士人民广场店",
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-22",
-        "lightCount": 2
-      },
-      {
-        "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
-        "date": "2026-11-22",
-        "lightCount": 2
+        "lightCount": 1
       },
       {
         "brandType": 2,
@@ -11850,6 +12117,18 @@
       {
         "brandType": 2,
         "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+        "date": "2026-11-22",
+        "lightCount": 2
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·上海来福士人民广场店",
+        "date": "2026-11-22",
+        "lightCount": 2
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-22",
         "lightCount": 2
       },
@@ -11903,13 +12182,13 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
+        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
         "date": "2026-11-23",
         "lightCount": 1
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-23",
         "lightCount": 1
       },
@@ -11933,6 +12212,12 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
+        "date": "2026-11-24",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·芮欧百货店",
         "date": "2026-11-24",
         "lightCount": 1
@@ -11952,12 +12237,6 @@
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·西岸中环店",
-        "date": "2026-11-24",
-        "lightCount": 1
-      },
-      {
-        "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
         "date": "2026-11-24",
         "lightCount": 1
       },
@@ -11975,12 +12254,6 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
-        "date": "2026-11-24",
-        "lightCount": 1
-      },
-      {
-        "brandType": 2,
         "shopName": "GANO HAIR·凯德晶萃店",
         "date": "2026-11-24",
         "lightCount": 1
@@ -11994,6 +12267,12 @@
       {
         "brandType": 2,
         "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+        "date": "2026-11-24",
+        "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
         "date": "2026-11-24",
         "lightCount": 1
       },
@@ -12017,13 +12296,13 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-25",
         "lightCount": 1
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
+        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
         "date": "2026-11-25",
         "lightCount": 1
       },
@@ -12041,13 +12320,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "shopName": "丽妍雅集Rubis SPA·西岸中环店",
         "date": "2026-11-26",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·美罗百货店",
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-26",
         "lightCount": 2
       },
@@ -12059,19 +12338,19 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·西岸中环店",
+        "shopName": "丽妍雅集Rubis SPA·美罗百货店",
         "date": "2026-11-26",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
+        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
         "date": "2026-11-26",
         "lightCount": 1
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
+        "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
         "date": "2026-11-26",
         "lightCount": 1
       },
@@ -12089,12 +12368,6 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
-        "date": "2026-11-26",
-        "lightCount": 1
-      },
-      {
-        "brandType": 2,
         "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-26",
         "lightCount": 1
@@ -12102,6 +12375,12 @@
       {
         "brandType": 2,
         "shopName": "GANO HAIR·凯德晶萃店",
+        "date": "2026-11-26",
+        "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
         "date": "2026-11-26",
         "lightCount": 1
       },
@@ -12119,18 +12398,6 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·上海来福士人民广场店",
-        "date": "2026-11-27",
-        "lightCount": 1
-      },
-      {
-        "brandType": 2,
-        "shopName": "GANO hair 造型·苏州中心店",
-        "date": "2026-11-27",
-        "lightCount": 1
-      },
-      {
-        "brandType": 2,
         "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-27",
         "lightCount": 1
@@ -12142,14 +12409,26 @@
         "lightCount": 1
       },
       {
-        "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·新天地店",
-        "date": "2026-11-28",
+        "brandType": 2,
+        "shopName": "GANO HAIR·上海来福士人民广场店",
+        "date": "2026-11-27",
+        "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO hair 造型·苏州中心店",
+        "date": "2026-11-27",
         "lightCount": 1
       },
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·北外滩来福士店",
+        "date": "2026-11-28",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·新天地店",
         "date": "2026-11-28",
         "lightCount": 1
       },
@@ -12239,13 +12518,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
         "date": "2026-11-30",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-30",
         "lightCount": 2
       },
@@ -12269,6 +12548,18 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "date": "2026-12-01",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·仲盛世界商城店",
+        "date": "2026-12-01",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
         "date": "2026-12-01",
         "lightCount": 1
@@ -12277,6 +12568,30 @@
         "brandType": 2,
         "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-12-01",
+        "lightCount": 4
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+        "date": "2026-12-01",
+        "lightCount": 2
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
+        "date": "2026-12-02",
+        "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
+        "date": "2026-12-02",
+        "lightCount": 2
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO hair 造型·苏州中心店",
+        "date": "2026-12-02",
         "lightCount": 1
       }
     ],
@@ -13275,7 +13590,7 @@
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-12-01",
-        "scanCount": 1
+        "scanCount": 2
       },
       {
         "brandType": 1,
@@ -13284,9 +13599,39 @@
         "scanCount": 1
       },
       {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·仲盛世界商城店",
+        "date": "2026-12-01",
+        "scanCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+        "date": "2026-12-01",
+        "scanCount": 11
+      },
+      {
         "brandType": 2,
         "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-12-01",
+        "scanCount": 4
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
+        "date": "2026-12-02",
+        "scanCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO hair 造型·苏州中心店",
+        "date": "2026-12-02",
+        "scanCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
+        "date": "2026-12-02",
         "scanCount": 1
       }
     ]
@@ -13301,13 +13646,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
+        "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
         "date": "2026-11-11",
         "lightCount": 4
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
+        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
         "date": "2026-11-11",
         "lightCount": 4
       },
@@ -13397,13 +13742,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
+        "shopName": "丽妍雅集Rubis SPA·蟠龙新天地店",
         "date": "2026-11-12",
         "lightCount": 5
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·蟠龙新天地店",
+        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
         "date": "2026-11-12",
         "lightCount": 5
       },
@@ -13595,13 +13940,13 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR+奈造型设计·虹桥天地店",
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-14",
         "lightCount": 3
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
+        "shopName": "GANO HAIR+奈造型设计·虹桥天地店",
         "date": "2026-11-14",
         "lightCount": 3
       },
@@ -13667,6 +14012,12 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "date": "2026-11-16",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·苏州中心广场店",
         "date": "2026-11-16",
         "lightCount": 1
@@ -13674,12 +14025,6 @@
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
-        "date": "2026-11-16",
-        "lightCount": 1
-      },
-      {
-        "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-16",
         "lightCount": 1
       },
@@ -13697,13 +14042,13 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·长宁来福士店",
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-16",
         "lightCount": 1
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
+        "shopName": "GANO HAIR·长宁来福士店",
         "date": "2026-11-16",
         "lightCount": 1
       },
@@ -13811,6 +14156,12 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
+        "date": "2026-11-19",
+        "lightCount": 2
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·芮欧百货店",
         "date": "2026-11-19",
         "lightCount": 2
@@ -13829,25 +14180,19 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
-        "date": "2026-11-19",
-        "lightCount": 2
-      },
-      {
-        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·凯德LuOne店",
         "date": "2026-11-19",
         "lightCount": 1
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·西岸中环店",
+        "shopName": "丽妍雅集Rubis SPA·LU1885陆里店",
         "date": "2026-11-19",
         "lightCount": 1
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·LU1885陆里店",
+        "shopName": "丽妍雅集Rubis SPA·西岸中环店",
         "date": "2026-11-19",
         "lightCount": 1
       },
@@ -13913,13 +14258,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·美罗百货店",
+        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
         "date": "2026-11-20",
         "lightCount": 4
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
+        "shopName": "丽妍雅集Rubis SPA·美罗百货店",
         "date": "2026-11-20",
         "lightCount": 4
       },
@@ -13955,25 +14300,25 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·宝杨宝龙广场店",
-        "date": "2026-11-20",
-        "lightCount": 2
-      },
-      {
-        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·仲盛世界商城店",
         "date": "2026-11-20",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·凯德LuOne店",
+        "shopName": "丽妍雅集Rubis SPA·宝杨宝龙广场店",
+        "date": "2026-11-20",
+        "lightCount": 2
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
         "date": "2026-11-20",
         "lightCount": 1
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·浦东嘉里城店",
+        "shopName": "丽妍雅集Rubis SPA·凯德LuOne店",
         "date": "2026-11-20",
         "lightCount": 1
       },
@@ -14003,6 +14348,12 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "date": "2026-11-21",
+        "lightCount": 7
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
         "date": "2026-11-21",
         "lightCount": 7
@@ -14010,12 +14361,6 @@
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·凯德LuOne店",
-        "date": "2026-11-21",
-        "lightCount": 7
-      },
-      {
-        "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-21",
         "lightCount": 7
       },
@@ -14081,21 +14426,15 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·苏州中心广场店",
-        "date": "2026-11-22",
-        "lightCount": 2
-      },
-      {
-        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
         "date": "2026-11-22",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "shopName": "丽妍雅集Rubis SPA·苏州中心广场店",
         "date": "2026-11-22",
-        "lightCount": 1
+        "lightCount": 2
       },
       {
         "brandType": 1,
@@ -14104,16 +14443,10 @@
         "lightCount": 1
       },
       {
-        "brandType": 2,
-        "shopName": "GANO HAIR·上海来福士人民广场店",
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-22",
-        "lightCount": 2
-      },
-      {
-        "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
-        "date": "2026-11-22",
-        "lightCount": 2
+        "lightCount": 1
       },
       {
         "brandType": 2,
@@ -14130,6 +14463,18 @@
       {
         "brandType": 2,
         "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+        "date": "2026-11-22",
+        "lightCount": 2
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·上海来福士人民广场店",
+        "date": "2026-11-22",
+        "lightCount": 2
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-22",
         "lightCount": 2
       },
@@ -14183,13 +14528,13 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
+        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
         "date": "2026-11-23",
         "lightCount": 1
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-23",
         "lightCount": 1
       },
@@ -14213,6 +14558,12 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
+        "date": "2026-11-24",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·芮欧百货店",
         "date": "2026-11-24",
         "lightCount": 1
@@ -14232,12 +14583,6 @@
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·西岸中环店",
-        "date": "2026-11-24",
-        "lightCount": 1
-      },
-      {
-        "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
         "date": "2026-11-24",
         "lightCount": 1
       },
@@ -14255,12 +14600,6 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
-        "date": "2026-11-24",
-        "lightCount": 1
-      },
-      {
-        "brandType": 2,
         "shopName": "GANO HAIR·凯德晶萃店",
         "date": "2026-11-24",
         "lightCount": 1
@@ -14274,6 +14613,12 @@
       {
         "brandType": 2,
         "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+        "date": "2026-11-24",
+        "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
         "date": "2026-11-24",
         "lightCount": 1
       },
@@ -14297,13 +14642,13 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
+        "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-25",
         "lightCount": 1
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·北外滩来福士店",
+        "shopName": "GANO HAIR Salon·凯德虹口商业中心店",
         "date": "2026-11-25",
         "lightCount": 1
       },
@@ -14321,13 +14666,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "shopName": "丽妍雅集Rubis SPA·西岸中环店",
         "date": "2026-11-26",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·美罗百货店",
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-26",
         "lightCount": 2
       },
@@ -14339,19 +14684,19 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·西岸中环店",
+        "shopName": "丽妍雅集Rubis SPA·美罗百货店",
         "date": "2026-11-26",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
+        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
         "date": "2026-11-26",
         "lightCount": 1
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·光启城时尚购物中心店",
+        "shopName": "丽妍雅集Rubis SPA·长宁来福士广场店",
         "date": "2026-11-26",
         "lightCount": 1
       },
@@ -14369,12 +14714,6 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
-        "date": "2026-11-26",
-        "lightCount": 1
-      },
-      {
-        "brandType": 2,
         "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-26",
         "lightCount": 1
@@ -14382,6 +14721,12 @@
       {
         "brandType": 2,
         "shopName": "GANO HAIR·凯德晶萃店",
+        "date": "2026-11-26",
+        "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
         "date": "2026-11-26",
         "lightCount": 1
       },
@@ -14399,18 +14744,6 @@
       },
       {
         "brandType": 2,
-        "shopName": "GANO HAIR·上海来福士人民广场店",
-        "date": "2026-11-27",
-        "lightCount": 1
-      },
-      {
-        "brandType": 2,
-        "shopName": "GANO hair 造型·苏州中心店",
-        "date": "2026-11-27",
-        "lightCount": 1
-      },
-      {
-        "brandType": 2,
         "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-11-27",
         "lightCount": 1
@@ -14422,14 +14755,26 @@
         "lightCount": 1
       },
       {
-        "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·新天地店",
-        "date": "2026-11-28",
+        "brandType": 2,
+        "shopName": "GANO HAIR·上海来福士人民广场店",
+        "date": "2026-11-27",
+        "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO hair 造型·苏州中心店",
+        "date": "2026-11-27",
         "lightCount": 1
       },
       {
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·北外滩来福士店",
+        "date": "2026-11-28",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·新天地店",
         "date": "2026-11-28",
         "lightCount": 1
       },
@@ -14519,13 +14864,13 @@
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
         "date": "2026-11-30",
         "lightCount": 2
       },
       {
         "brandType": 1,
-        "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-11-30",
         "lightCount": 2
       },
@@ -14549,6 +14894,18 @@
       },
       {
         "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·久光百货店",
+        "date": "2026-12-01",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·仲盛世界商城店",
+        "date": "2026-12-01",
+        "lightCount": 1
+      },
+      {
+        "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·七宝领展广场店",
         "date": "2026-12-01",
         "lightCount": 1
@@ -14557,6 +14914,30 @@
         "brandType": 2,
         "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-12-01",
+        "lightCount": 4
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+        "date": "2026-12-01",
+        "lightCount": 2
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
+        "date": "2026-12-02",
+        "lightCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
+        "date": "2026-12-02",
+        "lightCount": 2
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO hair 造型·苏州中心店",
+        "date": "2026-12-02",
         "lightCount": 1
       }
     ],
@@ -15555,7 +15936,7 @@
         "brandType": 1,
         "shopName": "丽妍雅集Rubis SPA·久光百货店",
         "date": "2026-12-01",
-        "scanCount": 1
+        "scanCount": 2
       },
       {
         "brandType": 1,
@@ -15564,9 +15945,39 @@
         "scanCount": 1
       },
       {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·仲盛世界商城店",
+        "date": "2026-12-01",
+        "scanCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR+奈造型设计·仁恒仓街店",
+        "date": "2026-12-01",
+        "scanCount": 11
+      },
+      {
         "brandType": 2,
         "shopName": "GANO HAIR·北外滩来福士店",
         "date": "2026-12-01",
+        "scanCount": 4
+      },
+      {
+        "brandType": 1,
+        "shopName": "丽妍雅集Rubis SPA·瑞虹太阳宫店",
+        "date": "2026-12-02",
+        "scanCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO hair 造型·苏州中心店",
+        "date": "2026-12-02",
+        "scanCount": 1
+      },
+      {
+        "brandType": 2,
+        "shopName": "GANO HAIR·北外滩来福士店",
+        "date": "2026-12-02",
         "scanCount": 1
       }
     ]
